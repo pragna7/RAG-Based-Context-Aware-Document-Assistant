@@ -3,6 +3,7 @@
 # 📚 RAG-Based-Context-Aware-Document-Assistant
 
 A **Retrieval-Augmented Generation (RAG)** based AI system that allows users to upload PDF documents and interact with them using natural language questions powered by **Google Gemini AI + FAISS vector search**.
+
 ---
 ## 🚀 Overview
 
