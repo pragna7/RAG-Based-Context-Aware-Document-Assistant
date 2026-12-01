@@ -192,5 +192,3 @@ GitHub: [https://github.com/pragna7](https://github.com/pragna7)
 Give it a ⭐ on GitHub to support development.
 
 ---
-
-
